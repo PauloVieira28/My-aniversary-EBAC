@@ -1,0 +1,12 @@
+// ==========================================================================
+// ARQUIVO PRINCIPAL — importa cada parte do projeto (BEM, um arquivo por bloco)
+// ==========================================================================
+@use 'base';
+@use 'buttons';
+@use 'section-heading';
+@use 'components/header';
+@use 'components/hero';
+@use 'components/sobre';
+@use 'components/countdown';
+@use 'components/ingressos';
+@use 'components/footer';

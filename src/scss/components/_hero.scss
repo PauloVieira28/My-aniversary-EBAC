@@ -1,0 +1,98 @@
+@use '../variables' as *;
+
+// ==========================================================================
+// HERO
+// ==========================================================================
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: var(--gradient-dark);
+  color: var(--color-white);
+  padding-top: 80px;
+
+  &__container {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: var(--space-lg);
+
+    @media (max-width: $breakpoint-desktop) {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+  }
+
+  &__title {
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    margin: var(--space-sm) 0;
+  }
+
+  &__subtitle {
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 480px;
+    margin-bottom: var(--space-md);
+
+    @media (max-width: $breakpoint-desktop) {
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+
+  &__info {
+    display: flex;
+    gap: var(--space-md);
+    margin-bottom: var(--space-md);
+
+    @media (max-width: $breakpoint-desktop) {
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    &-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    &-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--color-accent);
+    }
+
+    &-value {
+      font-weight: 600;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+
+    @media (max-width: $breakpoint-desktop) {
+      justify-content: center;
+    }
+  }
+
+  &__art {
+    display: flex;
+    justify-content: center;
+  }
+
+  &__svg {
+    width: 100%;
+    max-width: 380px;
+  }
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+}

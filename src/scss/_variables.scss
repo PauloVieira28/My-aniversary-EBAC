@@ -1,0 +1,44 @@
+// ==========================================================================
+// VARIÁVEIS DO PROJETO
+// ==========================================================================
+
+// --- Breakpoints (uso apenas no SCSS, dentro dos media queries) ---
+$breakpoint-mobile: 480px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+
+// --- Fontes (usadas para montar o @import no style.scss) ---
+$font-display: 'Poppins', sans-serif;
+$font-body: 'Inter', sans-serif;
+
+// --- CSS Custom Properties (variáveis CSS reais, acessíveis também via JS) ---
+:root {
+  // Cores principais
+  --color-bg: #120c1e;
+  --color-bg-light: #f7f4fb;
+  --color-primary: #1b1230;
+  --color-accent: #ff6f61;      // coral/laranja - CTA e detalhes
+  --color-accent-2: #7b5cff;    // roxo - gradientes
+  --color-text: #241a38;
+  --color-text-light: #6f6683;
+  --color-white: #ffffff;
+
+  // Tipografia
+  --font-display: #{$font-display};
+  --font-body: #{$font-body};
+
+  // Espaçamento (escala em rem)
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 6rem;
+
+  // Bordas e sombras
+  --radius: 12px;
+  --shadow: 0 8px 16px rgba(27, 18, 48, 0.12);
+
+  // Gradiente principal do evento
+  --gradient-primary: linear-gradient(135deg, var(--color-accent-2) 0%, var(--color-accent) 100%);
+  --gradient-dark: linear-gradient(160deg, #1b1230 0%, #2c1a4d 60%, #3a1e5c 100%);
+}

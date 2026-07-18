@@ -1,0 +1,41 @@
+// ==========================================================================
+// INGRESSOS
+// ==========================================================================
+.ingressos {
+  padding: var(--space-xl) 0;
+}
+
+.ticket-card {
+  max-width: 420px;
+  margin: 0 auto;
+  background: var(--color-white);
+  border-radius: var(--radius);
+  padding: var(--space-lg) var(--space-md);
+  box-shadow: var(--shadow);
+  text-align: center;
+  border-top: 6px solid var(--color-accent);
+
+  &__price {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-accent);
+    margin-top: 0.4rem;
+  }
+
+  &__list {
+    margin: var(--space-md) 0;
+    text-align: left;
+  }
+
+  &__item {
+    padding: 0.4rem 0;
+    color: var(--color-text-light);
+  }
+
+  &__note {
+    display: block;
+    margin-top: var(--space-sm);
+    color: var(--color-text-light);
+  }
+}

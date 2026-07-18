@@ -1,0 +1,45 @@
+// ==========================================================================
+// CONTAGEM REGRESSIVA
+// ==========================================================================
+.contagem {
+  padding: var(--space-xl) 0;
+  background: var(--gradient-dark);
+  color: var(--color-white);
+  text-align: center;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+
+  &__box {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius);
+    padding: var(--space-md) var(--space-sm);
+    min-width: 100px;
+  }
+
+  &__number {
+    display: block;
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-weight: 700;
+    color: var(--color-accent);
+  }
+
+  &__label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  &__ended {
+    margin-top: var(--space-md);
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+}

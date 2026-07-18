@@ -1,0 +1,26 @@
+{
+  "name": "aniversario-landing-page",
+  "version": "1.0.0",
+  "description": "Landing page de evento (aniversario) - projeto de estudo com Gulp, Parcel, SCSS e JavaScript",
+  "source": "index.html",
+  "scripts": {
+    "sass": "gulp sass",
+    "sass:watch": "gulp watch",
+    "start": "npm run sass && concurrently \"npm run sass:watch\" \"parcel index.html --port 1234\"",
+    "build": "npm run sass && parcel build index.html",
+    "clean": "rimraf dist .parcel-cache src/css"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "gulp": "^4.0.2",
+    "gulp-sass": "^5.1.0",
+    "parcel": "^2.12.0",
+    "rimraf": "^5.0.5",
+    "sass": "^1.77.6"
+  },
+  "dependencies": {
+    "aos": "^2.3.4"
+  }
+}

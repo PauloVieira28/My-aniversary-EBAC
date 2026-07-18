@@ -1,0 +1,119 @@
+@use '../variables' as *;
+
+// ==========================================================================
+// HEADER (com pseudo-elemento ::before no logo)
+// ==========================================================================
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background: var(--color-primary);
+
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+  }
+}
+
+.logo {
+  position: relative;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--color-white);
+  padding-left: 1.4rem;
+
+  &__highlight {
+    color: var(--color-accent);
+  }
+
+  // Pseudo-elemento decorativo antes do texto da logo
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--gradient-primary);
+    box-shadow: 0 0 12px var(--color-accent);
+  }
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+
+  &__list {
+    display: flex;
+    gap: var(--space-md);
+  }
+
+  &__link {
+    color: var(--color-white);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: var(--color-accent);
+    }
+  }
+}
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+
+  &__bar {
+    width: 24px;
+    height: 2px;
+    background: var(--color-white);
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+}
+
+// ==========================================================================
+// RESPONSIVIDADE DO CABEÇALHO (menu mobile)
+// ==========================================================================
+@media (max-width: $breakpoint-tablet) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav {
+    position: fixed;
+    top: 80px;
+    right: 0;
+    width: 260px;
+    height: calc(100vh - 80px);
+    background: var(--color-primary);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--space-md);
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+
+    &.is-open {
+      transform: translateX(0);
+    }
+
+    &__list {
+      flex-direction: column;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+  }
+}

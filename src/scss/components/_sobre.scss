@@ -1,0 +1,50 @@
+@use '../variables' as *;
+
+// ==========================================================================
+// SOBRE / CARDS
+// ==========================================================================
+.sobre {
+  padding: var(--space-xl) 0;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+
+  @media (max-width: $breakpoint-desktop) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: $breakpoint-mobile) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background: var(--color-white);
+  border-radius: var(--radius);
+  padding: var(--space-md);
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease;
+
+  &:hover {
+    transform: translateY(-6px);
+  }
+
+  &__icon {
+    font-size: 2rem;
+    margin-bottom: var(--space-xs);
+  }
+
+  &__title {
+    margin-bottom: 0.3rem;
+    font-size: 1.1rem;
+  }
+
+  &__text {
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+  }
+}
